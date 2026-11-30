@@ -3,7 +3,9 @@ import Link from "next/link";
 import EmailSignupCTA from "../../components/layout/EmailSignupCTA";
 
 export const metadata: Metadata = {
-  title: "How Loan Terms Affect Monthly Payments | MYLOANPREVIEW",
+  title: {
+    absolute: "How Loan Terms Affect Monthly Payments: Examples | MYLOANPREVIEW",
+  },
   description:
     "Learn how shorter and longer loan terms affect monthly payments, total interest, repayment time, and the overall cost of borrowing.",
 };
